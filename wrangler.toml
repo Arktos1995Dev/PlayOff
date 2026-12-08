@@ -6,7 +6,7 @@ directory = "./dist"
 binding = "ASSETS"
 not_found_handling = "single-page-application"
 [[d1_databases]]
-binding = "playoff"
+binding = "DB"
 database_name = "playoff"
 database_id = "24f9eea1-3748-4f79-a8ce-55798a94d47f"
 migrations_dir = "migrations"
