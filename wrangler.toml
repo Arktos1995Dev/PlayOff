@@ -1,4 +1,4 @@
-name = "playoff-tournament"
+name = "playoff"
 compatibility_date = "2026-12-01"
 main = "worker/index.ts"
 [assets]
@@ -15,4 +15,4 @@ name = "ROOMS"
 class_name = "TournamentRoom"
 [[migrations]]
 tag = "v1"
-new_classes = ["TournamentRoom"]
+new_sqlite_classes = ["TournamentRoom"]
