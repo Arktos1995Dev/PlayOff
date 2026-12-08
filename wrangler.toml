@@ -11,6 +11,9 @@ binding = "DB"
 database_name = "playoff"
 database_id = "24f9eea1-3748-4f79-a8ce-55798a94d47f"
 migrations_dir = "migrations"
+[[r2_buckets]]
+binding = "IMAGES"
+bucket_name = "playoff-images"
 [[durable_objects.bindings]]
 name = "ROOMS"
 class_name = "TournamentRoom"
