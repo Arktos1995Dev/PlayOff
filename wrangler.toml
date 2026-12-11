@@ -11,6 +11,10 @@ binding = "DB"
 database_name = "playoff"
 database_id = "24f9eea1-3748-4f79-a8ce-55798a94d47f"
 migrations_dir = "migrations"
+[[d1_databases]]
+binding = "GAMES_DB"
+database_name = "steam-games"
+database_id = "77317d10-6069-447f-8d36-b3c92eded4e7"
 [[r2_buckets]]
 binding = "IMAGES"
 bucket_name = "playoff-images"
